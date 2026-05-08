@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Huru BCS Time Sync</title>
+<style>
+body { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; max-width: 720px; margin: 60px auto; padding: 0 24px; color: #222; line-height: 1.55; }
+h1 { font-size: 1.6rem; }
+h2 { font-size: 1.15rem; margin-top: 2rem; }
+a { color: #0b6cff; }
+ul { padding-left: 1.25rem; }
+hr { border: 0; border-top: 1px solid #ddd; margin: 2.5rem 0; }
+.muted { color: #666; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<h1>Huru BCS Time Sync</h1>
+
+<p>Internal accounting-automation utility used by <strong>Huru Inc.</strong> to push billable time entries and customer / service-item records into our own QuickBooks Online account, in support of the <a href="https://huru.io">Huru</a> &mdash; Bedside Clinical Systems engagement.</p>
+
+<h2>Scope</h2>
+<ul>
+  <li>Connects only to QuickBooks Online accounts owned by Huru Inc.</li>
+  <li>Operates on <em>our own</em> accounting data &mdash; no third-party customers' books are touched.</li>
+  <li>Not distributed to other organizations. Not listed on the Intuit App Marketplace.</li>
+</ul>
+
+<h2>Operations</h2>
+<ul>
+  <li>Customer / sub-customer creation (idempotent).</li>
+  <li>Service Item creation (idempotent).</li>
+  <li>Time Activity creation from a versioned monthly CSV.</li>
+</ul>
+
+<h2>Documents</h2>
+<ul>
+  <li><a href="privacy.html">Privacy Policy</a></li>
+  <li><a href="eula.html">End-User License Agreement / Terms of Use</a></li>
+  <li><a href="disconnect.html">Disconnect</a></li>
+</ul>
+
+<hr>
+<p class="muted">Operator: Huru Inc. &middot; Contact: <a href="mailto:edovale@huru.io">edovale@huru.io</a> &middot; Phone: +1 (416) 434-5073</p>
+</body>
+</html>

@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Disconnect &mdash; Huru BCS Time Sync</title>
+<style>
+body { font-family: system-ui, -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; max-width: 720px; margin: 60px auto; padding: 0 24px; color: #222; line-height: 1.55; }
+h1 { font-size: 1.6rem; }
+a { color: #0b6cff; }
+hr { border: 0; border-top: 1px solid #ddd; margin: 2.5rem 0; }
+.muted { color: #666; font-size: 0.9rem; }
+</style>
+</head>
+<body>
+<h1>Disconnect Huru BCS Time Sync</h1>
+<p class="muted"><a href="index.html">Back to overview</a></p>
+
+<p>Huru BCS Time Sync is an internal-use application that connects only to Huru Inc.'s own QuickBooks Online account. To revoke its OAuth authorization at any time:</p>
+
+<ol>
+  <li>Visit Intuit's connections page: <a href="https://intuit.me/connections">https://intuit.me/connections</a></li>
+  <li>Locate "Huru BCS Time Sync" (or "Internal Huru Integrations") in the list of connected apps.</li>
+  <li>Click <strong>Disconnect</strong> next to the app's entry.</li>
+  <li>Confirm disconnection in the prompt.</li>
+</ol>
+
+<p>Once disconnected, the App's refresh token is invalidated and no further API calls can be made until OAuth authorization is re-granted.</p>
+
+<p>If you believe access should be revoked but are unable to do so via the link above, contact <a href="mailto:edovale@huru.io">edovale@huru.io</a> directly.</p>
+
+<hr>
+<p class="muted">&copy; 2026 Huru Inc.</p>
+</body>
+</html>
